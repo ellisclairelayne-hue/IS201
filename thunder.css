@@ -1,0 +1,289 @@
+/* thunder.css - written from scratch for the OKC Thunder page.
+   Palette: navy ground, light cards, orange and yellow accents.
+   Text pairings used: light text on navy, navy text on light cards. */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #0b2545;
+  background-image: linear-gradient(180deg, #0b2545 0%, #0f3460 55%, #0b2545 100%);
+  color: #e8eef7;
+  font-family: "Barlow", "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  line-height: 1.05;
+}
+
+h1 {
+  font-size: 3.4rem;
+  margin: 0 0 12px;
+  color: #ffffff;
+}
+
+h2 {
+  font-size: 2.1rem;
+  margin: 0 0 14px;
+  color: #0b2545;
+}
+
+h3 {
+  font-size: 1.35rem;
+  margin: 18px 0 6px;
+  color: #0b2545;
+}
+
+a {
+  color: #0a5a96;
+  font-weight: 600;
+}
+
+a:hover {
+  color: #0b2545;
+}
+
+/* ---------- Top navigation ---------- */
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding: 14px 32px;
+  background-color: #071a33;
+  border-bottom: 3px solid #fdbb30;
+}
+
+.topbar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.topbar a:hover {
+  color: #fdbb30;
+}
+
+.topbar .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px 48px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 56px 24px 40px;
+}
+
+.hero .text {
+  flex: 1 1 380px;
+}
+
+.hero .kicker {
+  color: #fdbb30;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  margin: 0 0 8px;
+}
+
+.hero .lede {
+  font-size: 1.2rem;
+  margin: 0;
+  color: #dbe6f4;
+}
+
+.hero img {
+  flex: 0 1 300px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Content cards ---------- */
+.content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px 48px;
+}
+
+.card {
+  background-color: #f4f7fb;
+  color: #12233d;
+  border-radius: 10px;
+  padding: 28px 32px;
+  margin-bottom: 28px;
+}
+
+.card ol > li,
+.card ul > li {
+  margin-bottom: 10px;
+}
+
+.card ol > li > strong {
+  color: #0b2545;
+}
+
+.card ul ul,
+.card ol ul {
+  margin-top: 6px;
+}
+
+.stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 18px 0 4px;
+}
+
+.stat {
+  flex: 1 1 150px;
+  background-color: #0b2545;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 12px 16px;
+  border-bottom: 4px solid #fdbb30;
+}
+
+.stat .num {
+  display: block;
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-size: 2.2rem;
+  line-height: 1;
+  color: #fdbb30;
+}
+
+.stat .lbl {
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+.note {
+  font-size: 0.95rem;
+  color: #3a4c68;
+  border-left: 4px solid #ef3b24;
+  padding-left: 14px;
+  margin-top: 16px;
+}
+
+/* ---------- Video ---------- */
+.video-wrap {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: #000000;
+}
+
+.video-wrap iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ---------- Tableau slot ---------- */
+.tableau-slot {
+  border: 2px dashed #0a5a96;
+  border-radius: 8px;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  color: #12233d;
+  background-color: #ffffff;
+}
+
+/* ---------- App link ---------- */
+.app-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 28px;
+  background-color: #fdbb30;
+  color: #0b2545;
+  border-radius: 10px;
+  padding: 24px 32px;
+  margin-bottom: 28px;
+}
+
+.app-card h2 {
+  margin: 0 0 6px;
+}
+
+.app-card p {
+  margin: 0;
+}
+
+.button {
+  display: inline-block;
+  background-color: #0b2545;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 12px 26px;
+  border-radius: 6px;
+}
+
+.button:hover {
+  background-color: #0a5a96;
+  color: #ffffff;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px 48px;
+  font-size: 0.95rem;
+  color: #c3d1e4;
+}
+
+.footer a {
+  color: #fdbb30;
+}
+
+.footer ul {
+  padding-left: 20px;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+  .card {
+    padding: 22px 20px;
+  }
+  .topbar {
+    padding: 12px 16px;
+  }
+}
